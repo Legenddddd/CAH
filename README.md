@@ -2,11 +2,13 @@
 
 # Shared Latent Characteristic Anchored Hash Codes Generation for Efficient Fine-grained Image Retrieval
 
-Zhen-Duo Chen, Li-Jun Zhao, Yongxin Wang, Yu-Wei Zhan, Xiao-Qian Liu, Xin Luo, and Xin-Shun Xu
+Zhen-Duo Chen<sup>*</sup>, Li-Jun Zhao<sup>*</sup>, Yongxin Wang, Yu-Wei Zhan, Xiao-Qian Liu, Xin Luo, and Xin-Shun Xu
+
+<sup>*</sup> Equal contribution.
 
 **IEEE TPAMI 2026**
 
-[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://doi.org/10.1109/TPAMI.2026.3723930)
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20TPAMI%202026-B31B1B)](https://doi.org/10.1109/TPAMI.2026.3723930)
 
 </div>
 
