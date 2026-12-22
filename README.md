@@ -1,4 +1,16 @@
+<div align="center">
+
 # Shared Latent Characteristic Anchored Hash Codes Generation for Efficient Fine-grained Image Retrieval
+
+Zhen-Duo Chen, Li-Jun Zhao, Yongxin Wang, Yu-Wei Zhan, Xiao-Qian Liu, Xin Luo, and Xin-Shun Xu
+
+**IEEE TPAMI 2026**
+
+[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://doi.org/10.1109/TPAMI.2026.3723930)
+
+</div>
+
+## 📚 Citation
 
 ```bibtex
 @ARTICLE{11655514,
@@ -13,12 +25,14 @@
 
 ```
 
-For fair comparison, codes for data loading are directly cited from SEMICON (SEMICON: A Learning-to-Hash Solution for Large-Scale Fine-Grained Image Retrieval. ECCV 2022: 531-548.).
+## 🚀 Training and Evaluation
 
-## Training 
 1. Download corresponding datasets, and update the data root in "train.py".
 2. Train the model with 
 ```shell
 python train.py
 ```
 
+## 🙏 Acknowledgment
+
+For fair comparison, codes for data loading are directly cited from SEMICON (SEMICON: A Learning-to-Hash Solution for Large-Scale Fine-Grained Image Retrieval. ECCV 2022: 531-548.).
